@@ -67,7 +67,8 @@ test.describe('журнал работ', () => {
 
     await page.getByTestId('filter-search').fill('неттакогоисполнителя123');
     await page.getByTestId('filter-apply').click();
-    await expect(page.getByTestId('entries-table')).not.toContainText(unique);
+    await expect(page.getByTestId('entries-table')).toHaveCount(0);
+    await expect(page.getByText('Пока пусто — добавьте запись в форме выше.')).toBeVisible();
   });
 
   test('валидация пустой формы', async ({ page }) => {
