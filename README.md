@@ -1,4 +1,5 @@
-# Журнал работ на строительном объекте
+\n
+[![CI](https://github.com/dorofeevb1/construction-journal/actions/workflows/ci.yml/badge.svg)](https://github.com/dorofeevb1/construction-journal/actions/workflows/ci.yml)
 
 Простой внутренний сайт для прораба: записать, что сделали на площадке, в каком объёме и кто выполнял. Всё хранится в PostgreSQL — после перезапуска контейнеров записи на месте.
 
